@@ -205,3 +205,5 @@ GRANT SELECT, INSERT, UPDATE
     GRANT SELECT, INSERT
     ON sgape_estudos.Devolucao
     TO 'sgape_estudos_admin'@'%';
+
+
